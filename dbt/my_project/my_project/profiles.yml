@@ -1,0 +1,12 @@
+my_project:   # ← remplace par le vrai nom du projet (regarde dans dbt_project.yml : name: '...')
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: db
+      user: omaima
+      password: omaima
+      port: 5432
+      dbname: db
+      schema: dev
+      threads: 4
